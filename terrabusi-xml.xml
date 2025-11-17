@@ -1,0 +1,122 @@
+<empresa>
+  <nombre>Terrabusi</nombre>
+  <ciudad_origen>Buenos Aires</ciudad_origen>
+  <direccion>Av Siempre Viva 123</direccion>
+  <correo>terrabusi@terrabusi.com</correo>
+  <telefono>+54 11 1234-45678</telefono>
+  <inauguracion>1911-05-15</inauguracion>
+
+  <productos>
+    <producto>
+      <nombre>Galletita Oreo</nombre>
+      <producto_tipo>Galleta de Chocolate</producto_tipo>
+      <sabor>Chocolate</sabor>
+      <peso>
+        <chico>150g</chico>
+        <grande>500g</grande>
+      </peso>
+      <vencimiento>25-12-31</vencimiento>
+      <tacc>true</tacc>
+      <ingredientes>
+        <harina_de_trigo>true</harina_de_trigo>
+        <azucar>true</azucar>
+        <aceite_vegetal>true</aceite_vegetal>
+      </ingredientes>
+      <precio>
+        <chico>800</chico>
+        <grande>1500</grande>
+      </precio>
+    </producto>
+
+    <producto>
+      <nombre>Galletita Mantequilla</nombre>
+      <producto_tipo>Galleta Clásica</producto_tipo>
+      <sabor>Sin Sabor</sabor>
+      <peso>
+        <chico>120g</chico>
+        <grande>400g</grande>
+      </peso>
+      <vencimiento>30-06-31</vencimiento>
+      <tacc>true</tacc>
+      <ingredientes>
+        <harina_de_trigo>true</harina_de_trigo>
+        <azucar>true</azucar>
+        <aceite_vegetal>true</aceite_vegetal>
+      </ingredientes>
+      <precio>
+        <chico>700</chico>
+        <grande>1300</grande>
+      </precio>
+    </producto>
+
+    <producto>
+      <nombre>Galletita Fresa</nombre>
+      <producto_tipo>Galleta de Frutas</producto_tipo>
+      <sabor>Fresa</sabor>
+      <peso>
+        <chico>100g</chico>
+        <grande>300g</grande>
+      </peso>
+      <vencimiento>20-09-31</vencimiento>
+      <tacc>true</tacc>
+      <ingredientes>
+        <harina_de_trigo>true</harina_de_trigo>
+        <azucar>true</azucar>
+        <aceite_vegetal>true</aceite_vegetal>
+      </ingredientes>
+      <precio>
+        <chico>600</chico>
+        <grande>1100</grande>
+      </precio>
+    </producto>
+
+    <producto>
+      <nombre>Galletita Canela</nombre>
+      <producto_tipo>Galleta Especial</producto_tipo>
+      <sabor>Canela</sabor>
+      <peso>
+        <chico>130g</chico>
+        <grande>450g</grande>
+      </peso>
+      <vencimiento>28-07-31</vencimiento>
+      <tacc>true</tacc>
+      <ingredientes>
+        <harina_de_trigo>true</harina_de_trigo>
+        <azucar>true</azucar>
+        <aceite_vegetal>true</aceite_vegetal>
+      </ingredientes>
+      <precio>
+        <chico>750</chico>
+        <grande>1400</grande>
+      </precio>
+    </producto>
+
+    <producto>
+      <nombre>Galletita Confitera</nombre>
+      <producto_tipo>Galleta Dulce</producto_tipo>
+      <sabor>Vainilla</sabor>
+      <peso>
+        <chico>110g</chico>
+        <grande>350g</grande>
+      </peso>
+      <vencimiento>15-11-31</vencimiento>
+      <tacc>true</tacc>
+      <ingredientes>
+        <harina_de_trigo>true</harina_de_trigo>
+        <azucar>true</azucar>
+        <aceite_vegetal>true</aceite_vegetal>
+      </ingredientes>
+      <precio>
+        <chico>650</chico>
+        <grande>1200</grande>
+      </precio>
+    </producto>
+  </productos>
+</empresa>
+
+Nota:
+
+Las estructuras anidadas (peso, ingredientes, precio) se mantuvieron como elementos hijos.
+true se mantiene como texto, ya que en XML no hay tipo boolean nativo, pero puedes usar true o false como valor si lo prefieres.
+El campo producto del JSON se tradujo como producto_tipo en XML para evitar confusión con el elemento producto padre.
+La estructura general usa <empresa> como raíz, con <productos> como contenedor para los productos.
